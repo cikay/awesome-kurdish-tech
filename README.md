@@ -24,7 +24,7 @@ A curated list of Kurdish language AI models, datasets and packages
 
 ### Segmentation
 
-- [wtpsplit](https://github.com/segment-any-text/wtpsplit) — Robust sentence/text segmentation using Segment Any Text (SaT) models across 85+ languages including Kurdish (`ku`); works without relying on punctuation or casing, useful for splitting raw corpora into sentences.
+- [wtpsplit](https://github.com/segment-any-text/wtpsplit) — Robust sentence/text segmentation using Segment Any Text (SaT) models across 85+ languages including Kurdish (`ku`); works without relying on punctuation or casing. Useful for sentence-splitting raw corpora when building voice (TTS/ASR) datasets and sentence-aligned parallel data.
 
 ### General Toolkit
 
